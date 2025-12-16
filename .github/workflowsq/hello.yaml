@@ -1,0 +1,14 @@
+name: Hello_workflow
+on:
+pull_request:
+branches:
+-develop
+
+jobs:
+ hello_job:
+runs-on: ubuntu-latest
+steps:
+-name: Welcome Step
+run: echo "everything is fine "
+
+
